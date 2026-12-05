@@ -1166,5 +1166,37 @@
     "alt_urls": [],
     "discovered_at": "2026-12-04T19:36:14+00:00",
     "status": "descoberta"
+  },
+  {
+    "source": "rss:weworkremotely.com",
+    "external_id": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago",
+    "title": "Integration Engineer (Chicago)",
+    "company": "Stripe",
+    "location": "Anywhere in the World",
+    "work_mode": "remoto",
+    "salary_text": "",
+    "description": "Headquarters: Chicago, US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. About the team Stripe’s Professional Services team works with our most strategic users. You will work on the highest visibility projects to provide technical expertise to our customers to help accelerate their knowledge, solution design and integrations with Stripe. This role is responsible for leading strategic conversations and developing plans that will transform the payments and financial infrastructure for leading enterprises. What you’ll do Responsibilities Collaborate with Sales, Solution Architecture and Implementation teams to drive client engagement, customer wins, and revenue on behalf of the Professional Services team Plan and execute integration engineering end-to-end, from high-level architecture down to code Think on your feet and comfortable talking about technical concepts, and explaining how Stripe works, both from a product feature and API architecture perspective Educate our users and the developer community about Stripe's value proposition, best practices and new technical developments Be the primary, ongoing technical point of contact for our largest users' and partners' technical teams Keep abreast of new Stripe technologies and software products and showcases technical thought leadership in whitepapers, conferences and other industry events Providing recommendations, feedback and best practices to the product and engineering teams Who you are We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. Minimum requirements 4 years + experience in a Software Engineering / Integration Engineering role Comfortable with various code-level debugging (Stripe code and user code) Be comfortable talking about technical concepts, and explaining how Stripe works, both from a product features and API architecture perspective. A user first approach & empathy with our users Confident and comfortable with customers Strong generalist technical experience Preferred requirements Enjoy the puzzle of solving open-ended problems, both individually and as a member of our team. Willingness to learn and teach others Collaborative, communicative, consultative Intellectually curious, with great problem solving skills To apply: https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "url": "https://weworkremotely.com/remote-jobs/stripe-integration-engineer-chicago?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published_at": "Thu, 03 Dec 2026 06:03:06 +0000",
+    "key": "7c9dae68aee605d8",
+    "alt_urls": [],
+    "discovered_at": "2026-12-05T19:05:50+00:00",
+    "status": "descoberta"
+  },
+  {
+    "source": "rss:weworkremotely.com",
+    "external_id": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer",
+    "title": "Software Engineer Interviewer",
+    "company": "Karat",
+    "location": "Anywhere in the World",
+    "work_mode": "remoto",
+    "salary_text": "",
+    "description": "Headquarters: Seattle URL: https://karat.com/ Come join Karat's Interview Engineer Community! Karat is always seeking talented engineers accross the world to join our Community. If you are interested in being considered for a future Interview Engineer opportunity, please submit your application to this posting. This is a contractor/freelancer opportunity, and work is compensated based on tasks performed once you complete onboarding. We hire worldwide and rotate which countries we recruit in. If you’re outside the U.S., check our website to see which countries are currently open, and apply there when your country is listed. What Interview Engineers do: Interview Engineers facilitate technical interviews with software developers around the world. As an Interview Engineer, you will create inclusive hiring processes by mitigating bias, improving hiring signals, and completing objective evaluations. These skills are critical to hiring and managing teams in startups and large enterprises. As a Karat Interview Engineer, you will: Interview— Facilitate an interview through Karat's platform. Create an enjoyable candidate experience while you evaluate a candidate's fundamental coding skills and technical knowledge. Evaluate— Provide input on the candidate's performance, coding style, communication skills, knowledge question answers, and coding approach. Partner— Collaborate with Karat to test content, processes, and products. The experience you will bring: 3+ years of experience as a Software Developer or Engineer Excellent English communication skills (written and oral) with a high level of professionalism and interpersonal skills Reliable access to a working webcam, microphone, and a stable Internet connection Experience conducting technical interviews is preferred (e.g., data structures, algorithms) While we review your application, learn more about life as an Interview Engineer by watching this video! To apply: https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "url": "https://weworkremotely.com/remote-jobs/karat-software-engineer-interviewer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "published_at": "Fri, 06 Nov 2026 18:27:52 +0000",
+    "key": "6e07b4c74daf32e0",
+    "alt_urls": [],
+    "discovered_at": "2026-12-05T19:05:50+00:00",
+    "status": "descoberta"
   }
 ]
